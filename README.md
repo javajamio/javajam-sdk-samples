@@ -38,6 +38,17 @@ The `javajam-maven-plugin` builds the blob in the `package` phase. Its settings:
 
 Each can also be set on the command line as `jam.<setting>`, for example `-Djam.skip`.
 
+## Deploy
+
+On a development network with the Bootstrap service, `jamt` from [polkajam's releases](https://github.com/paritytech/polkajam-releases) creates the service and sends it work:
+
+```bash
+jamt create-service -G 1000000 -g 1000000 target/counter.jam 1000000000
+jamt item -G 5000000 -g 5000000 1 hello
+```
+
+See [Deploy it](https://javajam.io/docs/sdk/#deploy-it) for starting the network and reading the result.
+
 ## License
 
 Apache-2.0
