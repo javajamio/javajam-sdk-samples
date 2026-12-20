@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.javajam.samples</groupId>
+        <artifactId>samples</artifactId>
+        <version>0.1.0</version>
+    </parent>
+
+    <artifactId>counter</artifactId>
+
+    <name>Counter</name>
+    <description>A JAM service that counts the bytes it is sent</description>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>io.javajam</groupId>
+                <artifactId>javajam-maven-plugin</artifactId>
+                <configuration>
+                    <service>io.javajam.samples.counter.Counter</service>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

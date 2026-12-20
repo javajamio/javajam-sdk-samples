@@ -5,11 +5,17 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>io.javajam.samples</groupId>
-    <artifactId>counter</artifactId>
+    <artifactId>samples</artifactId>
     <version>0.1.0</version>
+    <packaging>pom</packaging>
 
-    <name>Counter</name>
-    <description>A JAM service that counts the bytes it is sent</description>
+    <name>JavaJAM SDK samples</name>
+
+    <modules>
+        <module>counter</module>
+        <module>bootstrap</module>
+        <module>null-authorizer</module>
+    </modules>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -40,6 +46,22 @@
     </dependencies>
 
     <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>io.javajam</groupId>
+                    <artifactId>javajam-maven-plugin</artifactId>
+                    <version>${javajam.version}</version>
+                    <executions>
+                        <execution>
+                            <goals>
+                                <goal>build</goal>
+                            </goals>
+                        </execution>
+                    </executions>
+                </plugin>
+            </plugins>
+        </pluginManagement>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -53,21 +75,6 @@
                 <configuration>
                     <argLine>--enable-native-access=ALL-UNNAMED</argLine>
                 </configuration>
-            </plugin>
-            <plugin>
-                <groupId>io.javajam</groupId>
-                <artifactId>javajam-maven-plugin</artifactId>
-                <version>${javajam.version}</version>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>build</goal>
-                        </goals>
-                        <configuration>
-                            <service>io.javajam.samples.counter.Counter</service>
-                        </configuration>
-                    </execution>
-                </executions>
             </plugin>
         </plugins>
     </build>
