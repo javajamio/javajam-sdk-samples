@@ -19,7 +19,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <javajam.version>0.6.0</javajam.version>
+        <javajam.version>0.6.1</javajam.version>
         <!-- services compile for java 21, the testkit runs the node on java 25 -->
         <maven.compiler.release>21</maven.compiler.release>
         <maven.compiler.testRelease>25</maven.compiler.testRelease>

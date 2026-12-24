@@ -38,8 +38,9 @@ The `javajam-maven-plugin` builds the blob in the `package` phase. Its settings:
 | Setting | Default | |
 |---|---|---|
 | `service` | | The class that implements `Service` or `Authorizer`. Required. |
-| `name` | the class name in lower case | The name inside the blob |
+| `name` | the class name in lower case | The name inside the blob. Only letters, digits, `_` and `-` are allowed. |
 | `version` | the project version | The version inside the blob |
+| `license` | empty | The license inside the blob, as an SPDX expression such as `Apache-2.0` |
 | `heapSize` | 4 MB | Heap size in bytes. Every call pays for the whole heap. |
 | `outputFile` | `target/<name>.jam` | Where to write the blob |
 | `skip` | `false` | Skip the build |
